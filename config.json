@@ -1,0 +1,20 @@
+{
+  "news_sources": [
+    "https://huggingface.co/blog",
+    "https://deepmind.google/discover/blog/"
+  ],
+  "max_articles_per_site": 3,
+  "interests": [
+    "agentic web",
+    "multimodality", 
+    "multi-agent systems",
+    "AI ventures",
+    "LLMs",
+    "machine learning",
+    "transformers",
+    "computer vision",
+    "natural language processing"
+  ],
+  "curator_name": "Michelle's Personal AI News Curator",
+  "summary_title": "AI News Summary"
+}
